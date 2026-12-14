@@ -21,3 +21,7 @@ Instagram: @codeunderload101
 - LLM Issues: /llm
 - RAG Issues: /rag
 - Prompt Issues: /prompt-engineering
+
+-All examples in this repository are simplified, recreated examples for learning purposes only.
+Actual production code, client data, or internal system details cannot be shared as per corporate policy.
+No proprietary code is included here.
